@@ -1,0 +1,59 @@
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  background: linear-gradient(135deg,#ff0057,#7f00ff);
+}
+
+.controls button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.search-box input {
+  width: 80%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin: 15px 0;
+}
+
+#song-list {
+  max-width: 500px;
+  margin: auto;
+}
+
+.song {
+  background: #1c1c1c;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.song:hover {
+  background: #292929;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #111;
+  padding: 15px;
+}
+#likeBtn {
+  margin-bottom: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}

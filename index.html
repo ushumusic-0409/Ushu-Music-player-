@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lofi Music Player</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎧 Lofi Music Player</h1>
+</header>
+
+<div class="controls">
+  <button onclick="filterSongs('lofi')">Lofi</button>
+  <button onclick="filterSongs('sad')">Sad Lofi</button>
+  <button onclick="filterSongs('romantic')">Romantic Lofi</button>
+  <button onclick="showFavorites()">❤️ Favorites</button>
+</div>
+
+<div class="search-box">
+  <input type="text" id="search" placeholder="Search song..." onkeyup="searchSong()">
+</div>
+
+<div id="song-list"></div>
+
+<div class="player">
+  <p id="now-playing">Select a song</p>
+  <button id="likeBtn" onclick="toggleLike()">🤍 Like</button>
+  <audio id="audio" controls></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
